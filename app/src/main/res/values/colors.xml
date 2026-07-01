@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Light Colors - Tinted for better look -->
+    <color name="primary">#006495</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#CBE6FF</color>
+    <color name="onPrimaryContainer">#001E30</color>
+
+    <color name="secondary">#50606E</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#D3E5F5</color>
+    <color name="onSecondaryContainer">#0C1D29</color>
+
+    <color name="tertiary">#65587E</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#EBDDFF</color>
+    <color name="onTertiaryContainer">#201637</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="errorContainer">#FFDAD6</color>
+    <color name="onErrorContainer">#410002</color>
+
+    <color name="background">#F7F9FF</color> <!-- Soft Blueish background -->
+    <color name="onBackground">#191C1E</color>
+    <color name="surface">#F7F9FF</color>
+    <color name="onSurface">#191C1E</color>
+    <color name="surfaceVariant">#DEE3EB</color>
+    <color name="onSurfaceVariant">#42474E</color>
+    <color name="outline">#72777F</color>
+
+    <!-- Note Card Colors - Vibrant but soft -->
+    <color name="note_color_1">#FFF4DE</color> <!-- Peach -->
+    <color name="note_color_2">#E7F3FF</color> <!-- Blue -->
+    <color name="note_color_3">#F0FAD8</color> <!-- Green -->
+    <color name="note_color_4">#FFE9F3</color> <!-- Pink -->
+    <color name="note_color_5">#F1F0FF</color> <!-- Lavender -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Compatibility -->
+    <color name="colorYellow">#006495</color>
+    <color name="colorCyan">#006A6A</color>
+    <color name="colorRed">#BA1A1A</color>
+</resources>

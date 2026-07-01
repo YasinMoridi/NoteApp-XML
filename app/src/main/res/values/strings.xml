@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">noteApp</string>
+    <string name="recycle_bin">سطل زباله</string>
+    <string name="title">عنوان نوشته</string>
+    <string name="detail">توضیحات نوشته</string>
+    <string name="save">ذخیره کردن</string>
+    <string name="cancel">منصرف شدن</string>
+</resources>
